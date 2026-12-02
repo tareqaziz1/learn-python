@@ -188,11 +188,18 @@ Hard Cap: Any bag strictly over 40 kg is rejected with "REJECTED: Too Heavy" reg
 allotted_weight = [23, 32][input("What is your ticket class? : ").lower().startswith("b")]
 is_GoldCardHolder = input("Do you have a gold card? (Yes/No): ").lower().startswith('y')
 weight = int(input("What's the weight of the luggage : "))
-
 fee = 0
 
-print(allotted_weight)
-print(is_GoldCardHolder)
+if weight > 40:
+    print("Rejected, Too Heavy!")
+else:
+    if is_GoldCardHolder:
+        allotted_weight = allotted_weight + 5
+        excess_weight = weight - allotted_weight
+        if excess_weight == 0:
+            print("No fee applied")
+
+
 
 
 
