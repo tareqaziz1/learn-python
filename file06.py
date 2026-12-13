@@ -192,18 +192,10 @@ fee = 0
 
 if weight > 40:
     print("Rejected, Too Heavy!")
-else:
-    if is_GoldCardHolder:
-        allotted_weight = allotted_weight + 5
-        excess_weight = weight - allotted_weight
-        if excess_weight == 0:
-            print("No fee applied")
-        else:
-            if excess_weight <= 5:
-                fee = excess_weight * 10
-            else:
-                fee = (excess_weight - 5) * 20 + 50
-                print(f"Total fee : {fee}")
+
+
+
+
 
 
 
