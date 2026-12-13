@@ -81,3 +81,22 @@ for col in range(num_cols):
 
 print("Averages:", averages)   # Shows all averages of each array number
 
+#Exercise 2
+#Write a Python script using nested for loops to find the largest number in each column of the scores grid and store those values in a new list called max_scores.
+
+scores = [
+    [85, 92, 78],
+    [90, 88, 95],
+    [76, 94, 82],
+    [89, 85, 91]
+]
+
+num_rows = len(scores)
+num_cols = len(scores[0])
+
+max_scores = []
+
+
+
+
+print("Column Maximums:", max_scores)
